@@ -1,6 +1,6 @@
 cask "canon-app" do
-  version "0.1.3"
-  sha256 "48c734c875368307347d6129344cf7ff079fc88bd9ea3a6a26bc35e579ede45d"
+  version "0.2.0"
+  sha256 "0e9d758b17f9e286197ada77383ac90bd0b9bc24308e2d155dce5a592370fd6a"
 
   url "https://github.com/oncanon/canon/releases/download/v#{version}/Canon-#{version}.zip"
   name "Canon"
