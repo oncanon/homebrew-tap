@@ -1,8 +1,8 @@
 class Canon < Formula
   desc "Deterministic, content-addressed typesetting for technical briefs"
   homepage "https://oncanon.dev/"
-  url "https://github.com/oncanon/canon/releases/download/v0.1.2/canon-0.1.2.tgz"
-  sha256 "f47466d15621ba569eb4ca70b3a958b17f4f99f0f5e60301ae233fcc6fc655a2"
+  url "https://github.com/oncanon/canon/releases/download/v0.1.3/canon-0.1.3.tgz"
+  sha256 "09ff8094210cbb2253d95af13452a108f7f3f964a09bf6bde2fe266ab7b68351"
   license "Apache-2.0"
 
   depends_on "node"
